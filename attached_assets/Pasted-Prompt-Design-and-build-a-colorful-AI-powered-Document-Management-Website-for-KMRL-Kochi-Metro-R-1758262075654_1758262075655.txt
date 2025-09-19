@@ -1,0 +1,83 @@
+Prompt:
+
+Design and build a colorful, AI-powered Document Management Website for KMRL (Kochi Metro Rail Limited) with a modern and attractive UI/UX.
+
+🌟 Core Features
+
+User Registration & Login
+
+Beautiful signup/login page with animations.
+
+Role-based access (Admin, HR, Legal, Safety, Engineering, Procurement).
+
+Document Upload & Ingestion
+
+Drag-and-drop upload box with icons.
+
+Support for PDF, Word, images, WhatsApp exports, emails.
+
+Show upload progress bar with animation.
+
+Processing & AI Workflow
+
+Apply OCR (Tesseract/Google Vision).
+
+Translate Malayalam ↔ English.
+
+Summarize and classify into departments.
+
+Show loading animation with AI “processing” effect.
+
+Knowledge Repository (Library)
+
+Attractive document library view with file cards (title, type, date, department).
+
+Search bar with filters (department, date, keyword).
+
+Preview window for quick look at summaries.
+
+Processed File Access
+
+User can:
+
+View processed document in a split screen (Original | Summary).
+
+Download original and processed versions.
+
+Tag/Bookmark important documents.
+
+Smart Dashboard & Alerts
+
+Role-based dashboards (HR, Engineering, Procurement).
+
+Colorful cards and charts showing latest compliance updates, safety alerts, and pending approvals.
+
+Notifications panel with alerts.
+
+🎨 UI/UX Design Requirements
+
+Frontend: React.js + TailwindCSS (smooth, responsive).
+
+Theme Colors: Kochi Metro-inspired → Blue (#0078d7), Green (#34d399), Orange (#f97316).
+
+Style: Metro-style modern design with rounded cards, gradients, and shadows.
+
+Navigation: Sidebar with icons for (Upload, Repository, Dashboard, Alerts, Settings).
+
+Animations: Framer Motion for smooth transitions (upload, processing, opening cards).
+
+Icons: Use Lucide/Feather icons for clarity (document, upload, AI, alerts, download).
+
+Visuals: Add metro-train themed illustrations in empty states (e.g., “No files uploaded yet”).
+
+⚙️ Tech Stack
+
+Frontend: React.js + TailwindCSS + Framer Motion
+
+Backend: FastAPI (Python) or Django REST
+
+AI/ML: Hugging Face Transformers, spaCy, Tesseract OCR
+
+Database: PostgreSQL/MongoDB + ElasticSearch
+
+Deployment: AWS/Azure/GCP with Docker + Kubernetes
